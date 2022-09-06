@@ -1,0 +1,1 @@
+![error showing image](https://github.com/tamim87/Nursery-DBMS/blob/main/Images/schema_dbProject.PNG "Schema")
